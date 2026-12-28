@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Component analysis of shift-aware fusion ($\varepsilon=1$; BACC in \%, mean $\pm$ standard deviation over 20 runs). All arms use the same features, private packets, classifier and covariance estimate. Weights: per-class gap-based scalar, hierarchical (empirical-Bayes) scalar that pools the shift variance across classes, or direction-wise. OC: common-mode offset correction. NC: privacy-noise variance in the weights. TCGA-CRC-DX: the 10 institutions whose test set contains both classes. The best result in each column is in bold.}\label{tab:ablation}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccccc}
+\toprule
+Arm & Weights & OC & NC & \multicolumn{2}{c}{Fed-ISIC2019} & \multicolumn{2}{c}{Camelyon17} & \multicolumn{2}{c}{TCGA-CRC-DX}\\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+ & & & & $n_b=16$ & $n_b=64$ & $n_b=16$ & $n_b=64$ & $n_b=16$ & $n_b=64$\\
+\midrule
+Local prototypes (no sharing) & -- & -- & -- & 27.08 $\pm$ 1.83 & 34.02 $\pm$ 2.53 & 81.64 $\pm$ 3.97 & 87.14 $\pm$ 1.80 & 50.94 $\pm$ 2.19 & 52.10 $\pm$ 1.41\\
+\midrule
+Gap-based scalar, per class & scalar &  & \checkmark & 29.62 $\pm$ 1.88 & 34.92 $\pm$ 1.64 & 86.90 $\pm$ 1.63 & 88.25 $\pm$ 1.45 & 55.49 $\pm$ 3.74 & 56.18 $\pm$ 2.78\\
+Hierarchical scalar (EB) & scalar &  & \checkmark & 31.01 $\pm$ 2.38 & 35.82 $\pm$ 2.16 & 87.14 $\pm$ 1.82 & 88.44 $\pm$ 1.44 & 56.02 $\pm$ 3.11 & 56.59 $\pm$ 2.47\\
+Direction-wise & direction &  & \checkmark & 30.60 $\pm$ 2.32 & \textbf{35.83 $\pm$ 2.02} & 86.96 $\pm$ 2.09 & 88.34 $\pm$ 1.49 & 54.61 $\pm$ 3.42 & 56.06 $\pm$ 2.66\\
+\rowcolor{oursbg}Hierarchical scalar (EB) + OC & scalar & \checkmark & \checkmark & 31.58 $\pm$ 1.68 & 35.22 $\pm$ 2.40 & 87.43 $\pm$ 1.80 & 88.72 $\pm$ 1.40 & \textbf{57.35 $\pm$ 3.21} & \textbf{57.43 $\pm$ 2.29}\\
+Direction-wise + OC, without NC & direction & \checkmark &  & \textbf{31.75 $\pm$ 1.96} & 35.30 $\pm$ 1.12 & 87.44 $\pm$ 1.98 & 88.90 $\pm$ 1.25 & 56.81 $\pm$ 3.24 & 56.90 $\pm$ 2.24\\
+\rowcolor{oursbg}PrivFuse: direction-wise + OC + NC & direction & \checkmark & \checkmark & 31.47 $\pm$ 1.79 & 35.56 $\pm$ 1.46 & \textbf{87.45 $\pm$ 1.99} & \textbf{88.93 $\pm$ 1.27} & 56.82 $\pm$ 3.25 & 56.75 $\pm$ 2.28\\
+\bottomrule
+\end{tabular}}
+\end{table*}

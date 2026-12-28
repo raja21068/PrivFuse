@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering
+\caption{BACC (\%) of the adaptive-covariance variant and other fusion rules on Fed-ISIC2019 ($\varepsilon=1$, $n_b=64$).}\label{tab:v7primFI}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccc}
+\toprule
+Method & A & B & C & D & E & F & Mean\\
+\midrule
+Local LR & 25.6 & 36.8 & 36.5 & 30.8 & \textbf{56.7} & 36.1 & 37.1\\
+Local LDA & 25.6 & 32.7 & 31.1 & 30.2 & 53.1 & 31.5 & 34.0\\
+Local LDA, isotropic & 25.2 & 34.3 & 36.7 & 30.3 & 56.2 & 31.7 & 35.7\\
+Global-DP & 25.9 & 29.5 & 23.8 & 20.1 & 37.4 & 28.8 & 27.6\\
+Inverse-variance fusion & 23.2 & 33.4 & 29.4 & 23.1 & 40.0 & 29.4 & 29.8\\
+Scalar-Shrink & 25.5 & 35.2 & 33.6 & 30.3 & 52.5 & 32.4 & 34.9\\
+FedFomo-style & 25.5 & 35.0 & 35.2 & 31.2 & 51.9 & 34.2 & 35.5\\
+PrivFuse & \textbf{26.3} & 40.9 & 36.3 & 30.6 & 48.3 & 31.0 & 35.6\\
+PrivFuse, adaptive covariance & 26.1 & \textbf{42.5} & \textbf{46.7} & \textbf{31.5} & 52.9 & 36.6 & \textbf{39.4}\\
+Share-or-local, after release & 25.6 & 41.5 & 42.3 & 31.2 & 52.9 & \textbf{36.9} & 38.4\\
+Share-or-local, before release & 26.1 & \textbf{42.5} & \textbf{46.7} & \textbf{31.5} & 52.9 & 36.6 & \textbf{39.4}\\
+Oracle scalar fusion$^{\dagger}$ & 25.7 & 39.5 & 34.5 & 31.0 & 52.8 & 32.5 & 36.0\\
+Oracle direction-wise fusion$^{\dagger}$ & 25.2 & 40.0 & 33.8 & 34.1 & 54.8 & 37.4 & 37.5\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.96\textwidth}{\scriptsize $^{\dagger}$Weights computed from the class means of the test set. These rows are diagnostic and cannot be used in practice, and they are excluded from the bold marks. Mean over 20 runs.}
+\end{table}

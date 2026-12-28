@@ -1,0 +1,32 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Sensitivity analyses (post hoc; BiomedCLIP, $d=64$, official test, 20 repetitions, center-mean balanced accuracy). Default settings: LW covariance, absent-class prior 0.05, $\delta=10^{-5}$, five peers, $C=1$. The isotropic-covariance result was not anticipated; on the development split it helped for $n_b\le64$ and hurt for $n_b=256$, so it is reported as a hypothesis, not adopted.}\label{tab:sens}
+{%
+\begin{tabular}{lrrrr}
+\toprule
+ & $\varepsilon$=1, $n\_b$=16 & $\varepsilon$=1, $n\_b$=64 & $\varepsilon$=4, $n\_b$=16 & $\varepsilon$=4, $n\_b$=64\\
+\midrule
+Local LDA: absent=0.01 & 0.271 & 0.340 & 0.271 & 0.340\\
+Local LDA: absent=0.2 & 0.271 & 0.340 & 0.271 & 0.340\\
+Local LDA: cov=iso & 0.279 & 0.357 & 0.279 & 0.357\\
+Local LDA: cov=lw & 0.271 & 0.340 & 0.271 & 0.340\\
+Local LDA: cov=oas & 0.271 & 0.338 & 0.271 & 0.338\\
+Local LR: C=0.1 & 0.287 & 0.364 & 0.287 & 0.364\\
+Local LR: C=1 & 0.286 & 0.371 & 0.286 & 0.371\\
+Local LR: C=10 & 0.285 & 0.367 & 0.285 & 0.367\\
+Local LR: C=innerCV & 0.285 & 0.368 & 0.285 & 0.368\\
+PrivFuse (LDA): absent=0.01 & 0.313 & 0.355 & 0.364 & 0.378\\
+PrivFuse (LDA): absent=0.2 & 0.314 & 0.354 & 0.364 & 0.377\\
+PrivFuse (LDA): cov=iso & 0.326 & 0.394 & 0.384 & 0.421\\
+PrivFuse (LDA): cov=lw & 0.315 & 0.356 & 0.365 & 0.380\\
+PrivFuse (LDA): cov=oas & 0.313 & 0.353 & 0.364 & 0.371\\
+PrivFuse (LDA): delta=1e-06 & 0.314 & 0.354 & 0.362 & 0.373\\
+PrivFuse (LDA): delta=1e-08 & 0.306 & 0.352 & 0.358 & 0.368\\
+PrivFuse (LDA): peers=1 & 0.297 & 0.353 & 0.328 & 0.369\\
+PrivFuse (LDA): peers=2 & 0.311 & 0.357 & 0.344 & 0.377\\
+PrivFuse (LDA): peers=3 & 0.312 & 0.356 & 0.346 & 0.375\\
+PrivFuse (LDA): peers=4 & 0.310 & 0.355 & 0.350 & 0.373\\
+PrivFuse (LDA): peers=5 & 0.315 & 0.356 & 0.365 & 0.380\\
+\bottomrule
+\end{tabular}}
+\end{table}

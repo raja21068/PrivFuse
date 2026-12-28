@@ -1,0 +1,18 @@
+2026-10-13 19:54:24 waiting for download
+2026-10-13 22:12:36 download verified
+2026-10-13 22:12:36 frozen hashes OK
+2026-10-13 22:18:35 features extracted: {"encoder": "biomedclip", "dataset": "TCGA-STAD (Zenodo 2530835, STAD archives)", "cap_per_patient": 300, "sites": ["BR", "CD", "CG", "D7", "F1", "FP", "HF", "HU", "MX", "R5", "RD", "VQ"], "zip_md5_verified": ""}
+2026-10-13 22:18:35 start v6
+2026-10-13 22:19:04 done v6
+2026-10-13 22:19:04 start v7
+2026-10-13 22:22:12 done v7
+2026-10-13 22:22:12 start eb
+2026-10-13 22:22:40 done eb
+2026-10-13 22:22:40 start patient
+2026-10-13 22:22:47 done patient
+2026-10-13 22:22:47 start ext
+2026-10-13 22:26:37 done ext
+2026-10-13 22:26:37 start nc
+2026-10-13 22:26:56 done nc
+2026-10-13 22:26:56 start analysis
+2026-10-13 22:26:58 V11_COMPLETE

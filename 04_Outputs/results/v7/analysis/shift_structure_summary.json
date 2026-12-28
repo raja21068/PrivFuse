@@ -1,0 +1,25 @@
+{
+ "oc_gain_eps1": {
+  "spearman_common_norm2": -0.4090909090909091,
+  "p": 0.2115450103420961,
+  "n": 11
+ },
+ "oc_gain_epsinf": {
+  "spearman_common_norm2": -0.22727272727272727,
+  "p": 0.501535667604937,
+  "n": 11
+ },
+ "median_common_share": {
+  "Camelyon17": 0.807,
+  "Fed-ISIC2019": 0.823
+ },
+ "median_common_share_ge5_classes": 0.7749628319072024,
+ "median_residual_to_separation": {
+  "Camelyon17": 0.052,
+  "Fed-ISIC2019": 0.211
+ },
+ "median_shift_to_separation": {
+  "Camelyon17": 0.311,
+  "Fed-ISIC2019": 1.018
+ }
+}

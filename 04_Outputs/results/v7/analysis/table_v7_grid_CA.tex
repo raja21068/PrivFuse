@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Camelyon17-WILDS: difference in site-mean balanced accuracy versus local LR for PrivFuse (top) and for the decision-augmented PrivFuse-or-local system (bottom), over privacy budgets and local sizes.}\label{tab:v7gridCA}
+\begin{tabular}{lrrrrrr}
+\toprule
+$\varepsilon$ & $n_b$=16 & $n_b$=32 & $n_b$=64 & $n_b$=128 & $n_b$=256 & $n_b$=all\\
+\midrule
+\multicolumn{7}{l}{\emph{PrivFuse $-$ local LR}}\\
+0.25 & +0.066 & +0.026 & +0.005 & -0.008 & +0.011 & +0.009\\
+0.5 & +0.067 & +0.026 & +0.006 & -0.007 & +0.012 & +0.009\\
+1 & +0.067 & +0.026 & +0.006 & -0.006 & +0.013 & +0.009\\
+2 & +0.067 & +0.026 & +0.007 & -0.006 & +0.013 & +0.009\\
+4 & +0.067 & +0.026 & +0.006 & -0.006 & +0.013 & +0.009\\
+8 & +0.067 & +0.026 & +0.007 & -0.006 & +0.013 & +0.009\\
+$\infty$ & +0.067 & +0.026 & +0.006 & -0.006 & +0.013 & +0.009\\
+\midrule\multicolumn{7}{l}{\emph{PrivFuse-or-local (post-release decision) $-$ local LR}}\\
+0.25 & +0.066 & +0.025 & +0.005 & -0.002 & +0.005 & +0.000\\
+0.5 & +0.066 & +0.025 & +0.007 & -0.002 & +0.008 & +0.000\\
+1 & +0.066 & +0.025 & +0.007 & -0.001 & +0.008 & +0.000\\
+2 & +0.067 & +0.026 & +0.008 & -0.001 & +0.008 & +0.000\\
+4 & +0.066 & +0.025 & +0.007 & -0.001 & +0.008 & +0.000\\
+8 & +0.066 & +0.025 & +0.008 & -0.001 & +0.008 & +0.000\\
+\bottomrule
+\end{tabular}
+\end{table}

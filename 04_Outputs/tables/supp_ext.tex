@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\caption{Discriminative alternatives on Fed-ISIC2019: differences in mean BACC (points).}\label{tab:ext}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+Comparison & $\varepsilon$ & 16 & 32 & 64 & 128 & 256 & all\\
+\midrule
+Anchored LR: PrivFuse prior $-$ local prior & 1 & 4.2 & 1.9 & 1.3 & 0.1 & 0.3 & $-1.2$\\
+Anchored LR: PrivFuse prior $-$ local prior & 4 & 9.2 & 5.6 & 3.0 & 2.2 & 1.6 & $-1.0$\\
+Anchored LR $-$ Local LR & 1 & 2.6 & 0.5 & $-1.6$ & $-1.6$ & $-1.3$ & 0.1\\
+Anchored LR $-$ Local LR & 4 & 7.7 & 4.2 & 0.1 & 0.5 & $-0.1$ & 0.2\\
+DP-FedAvg+FT $-$ Local LR & 1 & $-2.4$ & $-1.9$ & $-0.7$ & $-0.4$ & $-0.4$ & 0.1\\
+DP-FedAvg+FT $-$ Local LR & 4 & $-2.5$ & $-1.6$ & $-0.6$ & $-0.4$ & $-0.4$ & $-0.1$\\
+Anchored LR $-$ DP-FedAvg+FT & 1 & 5.1 & 2.5 & $-0.9$ & $-1.2$ & $-0.9$ & 0.0\\
+Anchored LR $-$ DP-FedAvg+FT & 4 & 10.2 & 5.8 & 0.7 & 0.9 & 0.3 & 0.3\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.96\textwidth}{\scriptsize Columns: number of local samples $n_b$. Anchored LR uses the PrivFuse prior unless stated otherwise. BiomedCLIP features, 20 runs.}
+\end{table}

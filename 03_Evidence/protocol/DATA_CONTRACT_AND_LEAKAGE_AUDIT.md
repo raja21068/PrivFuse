@@ -1,0 +1,9 @@
+# Cache schema, privacy-unit semantics and leakage audit
+
+Every center folder has `train.npz`, `dev.npz`, and `audit.npz`; only finalized caches include `test.npz`. Every compressed NumPy file contains `x` (N x d float features), `y` (integer 0..K-1), `unit_id` (record/patient identifiers), and scalar `unit_type` (`record` or `patient`). Root `PROVENANCE.json` binds class count, patient-group verification and stage. All arrays load with `allow_pickle=False`.
+
+`trustfed_v5.data.load_sites` enforces feature dimensions, class vocabulary, provenance and cross-split/cross-site privacy-unit disjointness. Grouping all records from one verified patient under the same ID must be done **before** splitting; patient ids must not appear in multiple splits. Fed-ISIC is record-level only, and its public source-center splitting cannot exclude the possibility of different records depicting the same lesion or person. Duplicate/near-duplicate image audits, label ontology audits, source test leakage checks and model pretraining overlap assessments require further authorized source metadata.
+
+**Do not treat:** synthetic centers as hospitals; repeated seeds as independent hospitals; record identifiers as patient identifiers; a fixed random projection as a semantically validated clinical concept representation; `test.npz` output as public data; or a mechanism test as evidence of clinical benefit.
+
+Default split inside the official Fed-ISIC training set is 70% train, 15% development and 15% audit, seeded by center (some small classes may not stratify). Original official test remains locked and is never used for fitting/tuning. A final extraction in a separate output directory includes test images once the protocol is frozen. Source counts may differ due to dataset version or flags; verify using the provenance and extracted arrays rather than assuming fixed counts.

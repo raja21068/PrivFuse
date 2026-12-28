@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\centering
+\caption{Gain in BACC (points) of PrivFuse on Camelyon17 with record-level privacy.}\label{tab:camelyon}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\toprule
+$\varepsilon$ & $n_b=16$ & $n_b=32$ & $n_b=64$ & $n_b=128$ & $n_b=256$ & all data\\
+\midrule
+\multicolumn{7}{l}{\emph{Compared to Local LDA}}\\
+0.25 & 5.6 (5) & 2.6 (5) & 1.5 (5) & 0.8 (5) & 0.4 (4) & 0.0 (4)\\
+0.5 & 5.8 (5) & 3.0 (5) & 1.8 (5) & 0.9 (4) & 0.5 (4) & 0.1 (4)\\
+1 & 5.8 (5) & 3.0 (5) & 1.8 (5) & 1.1 (4) & 0.5 (4) & 0.1 (4)\\
+2 & 5.9 (5) & 3.0 (5) & 1.8 (5) & 1.0 (5) & 0.6 (4) & 0.1 (4)\\
+4 & 5.9 (5) & 3.0 (5) & 1.8 (5) & 1.1 (5) & 0.6 (4) & 0.1 (4)\\
+8 & 5.9 (5) & 3.1 (5) & 1.8 (5) & 1.1 (5) & 0.6 (4) & 0.1 (4)\\
+$\infty$ & 5.9 (5) & 3.1 (5) & 1.8 (5) & 1.1 (5) & 0.6 (4) & 0.1 (4)\\
+\midrule
+\multicolumn{7}{l}{\emph{Compared to Local LR}}\\
+0.25 & 6.7 (5) & 2.6 (5) & 1.3 (3) & 1.2 (3) & 1.1 (4) & 0.9 (4)\\
+0.5 & 6.9 (5) & 2.9 (5) & 1.6 (4) & 1.4 (4) & 1.2 (4) & 0.9 (4)\\
+1 & 6.9 (5) & 3.0 (5) & 1.6 (4) & 1.5 (4) & 1.3 (4) & 0.9 (4)\\
+2 & 7.0 (5) & 3.0 (5) & 1.6 (4) & 1.5 (4) & 1.3 (4) & 0.9 (4)\\
+4 & 7.0 (5) & 3.0 (5) & 1.6 (4) & 1.5 (4) & 1.3 (4) & 0.9 (4)\\
+8 & 7.0 (5) & 3.0 (5) & 1.6 (4) & 1.5 (4) & 1.3 (4) & 0.9 (4)\\
+$\infty$ & 7.0 (5) & 3.0 (5) & 1.6 (4) & 1.5 (4) & 1.3 (4) & 0.9 (4)\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.96\textwidth}{\scriptsize Number of hospitals with a gain (of five) in parentheses. Mean over 20 runs.}
+\end{table}

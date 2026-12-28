@@ -1,0 +1,23 @@
+% files with the reported numbers, read by r1_supp_format.py
+\input{04_Outputs/results/v6/analysis/numbers.tex}
+\input{04_Outputs/results/v6/analysis/numbers_boot.tex}
+\input{04_Outputs/results/v6/analysis/numbers_ens.tex}
+\input{04_Outputs/results/v6/analysis/numbers_ext.tex}
+\input{04_Outputs/results/v6/analysis/numbers_cam.tex}
+\input{04_Outputs/results/v7/analysis/numbers_sim.tex}
+\input{04_Outputs/results/v7/analysis/numbers_v7.tex}
+\input{04_Outputs/results/v7/analysis/numbers_shift.tex}
+\input{04_Outputs/results/v7/analysis/numbers_deff.tex}
+\input{04_Outputs/results/v7/analysis/numbers_cluster.tex}
+\input{04_Outputs/results/v7/analysis/numbers_diag.tex}
+\input{04_Outputs/results/v7/analysis/numbers_v8.tex}
+\input{04_Outputs/tables/numbers_kbs.tex}
+\input{04_Outputs/tables/numbers_mcc.tex}
+\input{04_Outputs/tables/numbers_protoerr.tex}
+\input{04_Outputs/tables/numbers_robust.tex}
+\input{04_Outputs/tables/numbers_mech.tex}
+\input{04_Outputs/tables/numbers_wins.tex}
+\input{04_Outputs/tables/numbers_stad.tex}
+\input{04_Outputs/tables/numbers_stadfig.tex}
+\input{04_Outputs/tables/numbers_r1.tex}
+\input{04_Outputs/tables/numbers_supp_pct.tex}

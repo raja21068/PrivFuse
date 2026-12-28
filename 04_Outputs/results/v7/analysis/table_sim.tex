@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Simulation (Section~\ref{sec:sim}): risk relative to the local mean (lower is better), averaged over all cells with non-zero shift. ``Shared: all classes shift along a common direction; ``random: class-specific random shift directions. Oracle rows use the true covariance and shift (not feasible).}\label{tab:sim}
+\begin{tabular}{lrrrr}
+\toprule
+Estimator & \multicolumn{2}{c}{Euclidean} & \multicolumn{2}{c}{Mahalanobis}\\
+ & shared & random & shared & random\\
+\midrule
+Scalar plug-in (DP-aware) & 0.654 & 0.651 & 1.033 & 0.827\\
+Scalar plug-in (DP-unaware) & 0.655 & 0.652 & 1.040 & 0.833\\
+Inverse-variance (no shift) & 1.982 & 1.979 & 7.690 & 4.309\\
+Oracle scalar & 0.611 & 0.611 & 1.052 & 0.819\\
+Spectral, LW, proportional shift & 0.648 & 0.643 & 0.955 & 0.788\\
+Spectral, LW, own-gap shift & 0.683 & 0.742 & 0.771 & 0.837\\
+Spectral, LW, shared shift profile & 0.546 & 0.666 & 0.639 & 0.768\\
+Spectral, isotropic cov. & 0.654 & 0.651 & 1.033 & 0.827\\
+Spectral, isotropic, shared profile & 0.624 & 0.696 & 0.979 & 0.925\\
+Spectral, true $\Sigma$, proportional & 0.628 & 0.624 & 0.952 & 0.786\\
+Spectral, true $\Sigma$, shared profile & 0.381 & 0.636 & 0.439 & 0.723\\
+Oracle spectral & 0.308 & 0.489 & 0.340 & 0.561\\
+\bottomrule
+\end{tabular}
+\end{table}

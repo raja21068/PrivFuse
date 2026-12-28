@@ -1,0 +1,20 @@
+{
+ "B_max_abs_diff_shared_methods": 0.0,
+ "B_n_shared_rows": 95760,
+ "B_primary_means": {
+  "local_lr": 0.3708,
+  "local_lda": 0.3402,
+  "privfuse_oc": 0.3556,
+  "ens_local_lr_lda": 0.3415,
+  "ens_privfuse_lr": 0.3582
+ },
+ "L_max_abs_diff_shared_methods": 0.0,
+ "L_n_shared_rows": 95760,
+ "L_primary_means": {
+  "local_lr": 0.335,
+  "local_lda": 0.3114,
+  "privfuse_oc": 0.3204,
+  "ens_local_lr_lda": 0.3123,
+  "ens_privfuse_lr": 0.3236
+ }
+}

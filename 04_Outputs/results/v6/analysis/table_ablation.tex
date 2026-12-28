@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Ablation (BiomedCLIP, $d=64$, center-mean balanced accuracy over 20 repetitions). Scalar DP-aware and DP-unaware shrinkage coincide, as predicted by Proposition~\ref{prop:absorb}.}\label{tab:ablation}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & $\varepsilon$=1, n=16 & $\varepsilon$=1, n=64 & $\varepsilon$=1, n=256 & $\varepsilon$=4, n=16 & $\varepsilon$=4, n=64 & $\varepsilon$=4, n=256 & $\varepsilon$=$\infty$, n=16 & $\varepsilon$=$\infty$, n=64 & $\varepsilon$=$\infty$, n=256\\
+\midrule
+Local LDA & 0.271 & 0.340 & 0.438 & 0.271 & 0.340 & 0.438 & 0.271 & 0.340 & 0.438\\
+Scalar shrinkage (DP-aware) & 0.296 & 0.349 & 0.443 & 0.354 & 0.374 & 0.453 & 0.383 & 0.413 & 0.483\\
+Scalar shrinkage (DP-unaware) & 0.296 & 0.349 & 0.441 & 0.354 & 0.374 & 0.452 & 0.383 & 0.413 & 0.483\\
+Spectral shrinkage & 0.306 & 0.358 & 0.449 & 0.346 & 0.376 & 0.461 & 0.378 & 0.409 & 0.476\\
+Spectral shrinkage (DP-unaware) & 0.307 & 0.355 & 0.443 & 0.347 & 0.377 & 0.454 & 0.378 & 0.409 & 0.476\\
+PrivFuse w/o DP variance & 0.318 & 0.353 & 0.442 & 0.365 & 0.380 & 0.455 & 0.409 & 0.430 & 0.495\\
+Offset-corrected peer prototypes & 0.290 & 0.274 & 0.259 & 0.358 & 0.327 & 0.310 & 0.404 & 0.410 & 0.439\\
+PrivFuse (proposed) & 0.315 & 0.356 & 0.451 & 0.365 & 0.380 & 0.463 & 0.409 & 0.430 & 0.495\\
+\bottomrule
+\end{tabular}}
+\end{table}

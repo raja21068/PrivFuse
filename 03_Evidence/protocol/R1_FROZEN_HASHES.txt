@@ -1,0 +1,15 @@
+dd89e7ae7b714b268b0d803ef0b2699a5fce4ba9b7ace1de90389be446729c6d *scripts/r1_run.py
+7fd7050ceaca9fee91b7c37c2710ad707fb72b27e7e86f33167ebcc7af8ee84a *scripts/r1_report.py
+de445a09cbd81a67b4b16ee385c6a1bfeb93d72534af2ff6d68b9c5599dbe15d *scripts/r1_extract_clip.py
+a4c48d7332349914843d86b0bca7a8dcbb6f94b7e9a56d8cec7d0e3f386c0b72 *scripts/run_r1.sh
+0fcc54e41a6de65fd8c79ef861cdc7fbbd7034e609529ce9a4328a1cb6378a85 *scripts/kbs_eb_baseline.py
+c2cd97a29cee5947e4fa642f18eee11217f99dee621c60ca337886eae6132e4b *scripts/v6_extended.py
+c1382642570390fea1b58cc06e25d2669660bbd6f1f85060e7544d5488351baa *scripts/v6_run_experiments.py
+e07c7bff647441eb1ee795bb5db8994fa24f58e02ee88917d32f9e33d5eb11f7 *src/trustfed_v6/fusion.py
+7f93f6883bb028ad1735754447f8a5435a74a900a3010845b01598777d4d35e4 *../03_Evidence/protocol/R1_REVISION_PLAN.md
+frozen 2026-12-28 02:31:26
+# Deviation 1, 2026-12-28 02:35:13: r1_extract_clip.py feeds the encoder 16 images at a time (GPU out of memory at 128).
+# Engineering change only; no CLIP result for Camelyon17 or TCGA-CRC-DX existed. New hash:
+d5ca4c864bb268834554e54f1087a90a5be78cfe9aa02ee81d4dbbce614bb350 *scripts/r1_extract_clip.py
+ADDENDUM A 2026-12-28  a3b0fa8b7efd7bf127675d7bcffdcf7f886b21726fa03a1ffa8e1c470d901044 *scripts/r1_loo.py
+ADDENDUM A 2026-12-28  e284e809ad790a1b2b7701a52352f2b1d01c54b6d144b3e4995aa568f5fe4730 *../03_Evidence/protocol/R1_REVISION_PLAN.md

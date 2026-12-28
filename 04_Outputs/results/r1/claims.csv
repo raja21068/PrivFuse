@@ -1,0 +1,11 @@
+conf,C1,C2,C3,C4,C5
+main_eps1,True,True,True,True,True
+seed20261013,True,True,True,True,True
+seed20261014,True,True,True,True,False
+seed20261015,True,True,True,True,False
+seed20261016,True,True,True,True,False
+seed20261017,True,True,True,True,True
+d16,True,True,False,True,True
+d32,True,True,True,False,True
+d128,True,True,True,True,True
+clip,True,True,False,True,False

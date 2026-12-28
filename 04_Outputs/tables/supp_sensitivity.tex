@@ -1,0 +1,41 @@
+\begin{table}[!htbp]
+\centering
+\caption{Sensitivity to one setting at a time on Fed-ISIC2019: mean BACC (\%).}\label{tab:sens}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llcccc}
+\toprule
+ & & \multicolumn{2}{c}{$\varepsilon=1$} & \multicolumn{2}{c}{$\varepsilon=4$}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Setting & Value & $n_b=16$ & $n_b=64$ & $n_b=16$ & $n_b=64$\\
+\midrule
+\multicolumn{6}{l}{\emph{Local LDA}}\\
+Default setting &  & 27.1 & 34.0 & 27.1 & 34.0\\
+Prior mass of unobserved classes & 0.01 & 27.1 & 34.0 & 27.1 & 34.0\\
+Prior mass of unobserved classes & 0.2 & 27.1 & 34.0 & 27.1 & 34.0\\
+Covariance & isotropic & 27.9 & 35.7 & 27.9 & 35.7\\
+Covariance & OAS & 27.1 & 33.8 & 27.1 & 33.8\\
+\midrule
+\multicolumn{6}{l}{\emph{Local LR}}\\
+Default setting &  & 28.6 & 37.1 & 28.6 & 37.1\\
+Regularization $C$ & 0.1 & 28.7 & 36.4 & 28.7 & 36.4\\
+Regularization $C$ & 10 & 28.5 & 36.7 & 28.5 & 36.7\\
+Regularization $C$ & inner cross-validation & 28.5 & 36.8 & 28.5 & 36.8\\
+\midrule
+\multicolumn{6}{l}{\emph{PrivFuse}}\\
+Default setting &  & 31.5 & 35.6 & 36.5 & 38.0\\
+Prior mass of unobserved classes & 0.01 & 31.3 & 35.5 & 36.4 & 37.8\\
+Prior mass of unobserved classes & 0.2 & 31.4 & 35.4 & 36.4 & 37.7\\
+Covariance & isotropic & 32.6 & 39.4 & 38.4 & 42.1\\
+Covariance & OAS & 31.3 & 35.3 & 36.4 & 37.1\\
+$\delta$ & $10^{-6}$ & 31.4 & 35.4 & 36.2 & 37.3\\
+$\delta$ & $10^{-8}$ & 30.6 & 35.2 & 35.8 & 36.8\\
+Number of peers & 1 & 29.7 & 35.3 & 32.8 & 36.9\\
+Number of peers & 2 & 31.1 & 35.7 & 34.4 & 37.7\\
+Number of peers & 3 & 31.2 & 35.6 & 34.6 & 37.5\\
+Number of peers & 4 & 31.0 & 35.5 & 35.0 & 37.3\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.96\textwidth}{\scriptsize Defaults: Ledoit--Wolf covariance, prior mass 0.05, $\delta=10^{-5}$, five peers, $C=1$. BiomedCLIP features, 20 runs.}
+\end{table}

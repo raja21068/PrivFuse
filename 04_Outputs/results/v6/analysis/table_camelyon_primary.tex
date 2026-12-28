@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Camelyon17-WILDS, primary setting ($\varepsilon=1$, $n_b=64$, record-level), balanced accuracy per hospital (H0--H4), mean over 20 repetitions.}\label{tab:camelyon_primary}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & H0 & H1 & H2 & H3 & H4 & Mean\\
+\midrule
+Local LR & 0.904 & 0.831 & 0.789 & 0.889 & 0.954 & 0.873\\
+Local LDA & 0.882 & 0.824 & 0.807 & 0.915 & 0.930 & 0.871\\
+DPPL-style cosine & 0.910 & 0.832 & 0.793 & 0.923 & 0.934 & 0.878\\
+Global DP prototypes (LDA) & 0.911 & 0.848 & 0.806 & 0.924 & 0.950 & 0.888\\
+Count-weighted fusion & 0.910 & 0.833 & 0.797 & 0.920 & 0.947 & 0.881\\
+PrivFuse & 0.911 & 0.857 & 0.808 & 0.922 & 0.948 & 0.889\\
+Ensemble LR + PrivFuse & 0.912 & 0.858 & 0.810 & 0.923 & 0.949 & 0.890\\
+Ensemble LR + local LDA & 0.885 & 0.824 & 0.808 & 0.915 & 0.932 & 0.873\\
+\bottomrule
+\end{tabular}
+\end{table}

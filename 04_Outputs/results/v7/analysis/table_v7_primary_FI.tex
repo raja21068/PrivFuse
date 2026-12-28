@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Fed-ISIC2019 (BiomedCLIP): balanced accuracy at $\varepsilon=1$, $n_b=64$ (mean over 20 repetitions; sites in columns). $^\dagger$Oracle rows use test-set class means and are not feasible.}\label{tab:v7primFI}
+{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & S0 & S1 & S2 & S3 & S4 & S5 & Mean\\
+\midrule
+Local LR & 0.256 & 0.368 & 0.365 & 0.308 & 0.567 & 0.361 & 0.371\\
+Local LDA (LW) & 0.256 & 0.327 & 0.311 & 0.302 & 0.531 & 0.315 & 0.340\\
+Local LDA (isotropic) & 0.252 & 0.343 & 0.367 & 0.303 & 0.562 & 0.317 & 0.357\\
+Global DP prototypes & 0.259 & 0.295 & 0.238 & 0.201 & 0.374 & 0.288 & 0.276\\
+Inverse-variance fusion (no shift) & 0.232 & 0.334 & 0.294 & 0.231 & 0.400 & 0.294 & 0.298\\
+Scalar gap-based shrinkage & 0.255 & 0.352 & 0.336 & 0.303 & 0.525 & 0.324 & 0.349\\
+Per-peer similarity weighting & 0.255 & 0.350 & 0.352 & 0.312 & 0.519 & 0.342 & 0.355\\
+PrivFuse v6 (LW) & 0.263 & 0.409 & 0.363 & 0.306 & 0.483 & 0.310 & 0.356\\
+PrivFuse (adaptive covariance) & 0.261 & 0.425 & 0.467 & 0.315 & 0.529 & 0.366 & 0.394\\
+PrivFuse-or-local (post-release decision) & 0.256 & 0.415 & 0.423 & 0.312 & 0.529 & 0.369 & 0.384\\
+PrivFuse-or-local (pre-release decision) & 0.261 & 0.425 & 0.467 & 0.315 & 0.529 & 0.366 & 0.394\\
+Oracle scalar fusion$^\dagger$ & 0.257 & 0.395 & 0.345 & 0.310 & 0.528 & 0.325 & 0.360\\
+Oracle spectral fusion$^\dagger$ & 0.252 & 0.400 & 0.338 & 0.341 & 0.548 & 0.374 & 0.375\\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\centering
+\caption{Stability of the main comparisons over projection seeds, feature dimensions and encoders ($\varepsilon=1$). Entries are mean paired differences in BACC (points) over institutions; an asterisk marks a 95\% bootstrap interval over institutions that excludes zero. Global-DP and the DP Gaussian head use peer packets only.}\label{tab:config}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{2}{c}{EB-Shrink+OC $-$ Local LDA} & \multicolumn{2}{c}{PrivFuse $-$ EB-Shrink+OC} & \multicolumn{2}{c}{Global-DP $-$ Local LDA} & \multicolumn{2}{c}{EB-Shrink+OC $-$ DP Gaussian head}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+ & \multicolumn{2}{c}{21 institutions} & \multicolumn{2}{c}{21 institutions} & \multicolumn{2}{c}{$n_b=64$} & \multicolumn{2}{c}{$n_b=64$}\\
+Configuration & $n_b=16$ & $n_b=64$ & $n_b=16$ & $n_b=64$ & Fed-ISIC2019 & Camelyon17 & Fed-ISIC2019 & TCGA-CRC-DX\\
+\midrule
+BiomedCLIP, $d=64$ (main) & $5.7$$^{*}$ & $3.3$$^{*}$ & $-0.3$ & $-0.2$ & $-8.5$$^{*}$ & $1.0$ & $6.9$$^{*}$ & $-4.1$$^{*}$\\
+\midrule
+Projection seed 2 & $6.7$$^{*}$ & $3.2$$^{*}$ & $-0.1$ & $-0.1$ & $-6.4$$^{*}$ & $-1.4$ & $6.4$$^{*}$ & $-5.6$$^{*}$\\
+Projection seed 3 & $6.3$$^{*}$ & $3.2$$^{*}$ & $-0.3$$^{*}$ & $0.0$ & $-6.2$$^{*}$ & $-0.8$ & $5.8$$^{*}$ & $-5.9$$^{*}$\\
+Projection seed 4 & $6.1$$^{*}$ & $2.8$$^{*}$ & $-0.4$$^{*}$ & $0.0$ & $-7.0$$^{*}$ & $-1.2$ & $6.0$$^{*}$ & $-4.7$\\
+Projection seed 5 & $5.6$$^{*}$ & $2.8$$^{*}$ & $-0.3$$^{*}$ & $0.0$ & $-8.9$$^{*}$ & $0.3$ & $6.6$$^{*}$ & $-4.3$\\
+Projection seed 6 & $5.2$$^{*}$ & $2.3$$^{*}$ & $-0.2$$^{*}$ & $0.0$ & $-8.9$$^{*}$ & $0.0$ & $7.0$$^{*}$ & $-2.0$\\
+\midrule
+BiomedCLIP, $d=16$ & $5.1$$^{*}$ & $2.9$$^{*}$ & $0.0$ & $0.0$ & $-3.5$$^{*}$ & $-3.1$ & $8.0$$^{*}$ & $-0.3$\\
+BiomedCLIP, $d=32$ & $5.1$$^{*}$ & $3.3$$^{*}$ & $-0.4$$^{*}$ & $-0.3$ & $-6.3$$^{*}$ & $-1.2$ & $8.7$$^{*}$ & $-2.8$\\
+BiomedCLIP, $d=128$ & $6.2$$^{*}$ & $2.4$$^{*}$ & $-0.3$ & $0.1$ & $-9.4$$^{*}$ & $-0.9$ & $6.3$$^{*}$ & $-6.1$$^{*}$\\
+\midrule
+CLIP ViT-L/14, $d=64$ & $5.6$$^{*}$ & $2.2$$^{*}$ & $-0.3$ & $-0.1$ & $-6.2$$^{*}$ & $-4.3$$^{*}$ & $3.0$ & $-7.8$$^{*}$\\
+\bottomrule
+\end{tabular}}
+\end{table*}

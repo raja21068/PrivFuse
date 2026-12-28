@@ -1,0 +1,18 @@
+{
+ "features": "features/camelyon_biomedclip.npz",
+ "out": "../04_Outputs/results/r1/d128_ca.csv",
+ "d": 128,
+ "proj_seed": 20261012,
+ "eps": [
+  1.0
+ ],
+ "budgets": [
+  16,
+  64
+ ],
+ "reps": 20,
+ "workers": 10,
+ "baselines": false,
+ "dev": false,
+ "K": 2
+}

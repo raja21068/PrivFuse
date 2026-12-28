@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\caption{BACC (\%) with and without an effective local sample size that accounts for patient clustering ($\varepsilon=1$).}\label{tab:cluster}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & & & \multicolumn{2}{c}{PrivFuse} & \multicolumn{2}{c}{Adaptive variant}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Dataset & $n_b$ & Local LR & Original & Clustering & Original & Clustering\\
+\midrule
+Camelyon17 & 16 & 80.5 & 87.5 & 87.5 & 87.2 & 87.3\\
+ & 64 & 87.3 & 88.9 & 88.7 & 88.0 & 88.3\\
+ & all & 90.7 & 91.6 & 91.0 & 91.6 & 91.0\\
+TCGA-CRC-DX & 16 & 67.3 & 65.2 & 64.6 & 66.8 & 66.9\\
+ & 64 & 68.4 & 69.6 & 67.6 & 68.1 & 68.6\\
+ & all & 69.7 & 70.2 & 68.2 & 70.2 & 68.2\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.96\textwidth}{\scriptsize Mean over institutions and 20 runs. TCGA-CRC-DX: all 23 sites.}
+\end{table}

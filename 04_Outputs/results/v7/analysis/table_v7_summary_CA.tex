@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Camelyon17-WILDS: site-level summary of balanced accuracy at $\varepsilon=1$, $n_b=64$ over 5 sites (mean over 20 repetitions per site). $^\dagger$Oracle rows use test-set class means and are not feasible.}\label{tab:v7sumCA}
+\begin{tabular}{lrrr}
+\toprule
+ & Mean & Median & Sites $>$ local LR\\
+\midrule
+Local LR & 0.873 & 0.889 & 0\\
+Local LDA (LW) & 0.871 & 0.882 & 2\\
+Local LDA (isotropic) & 0.860 & 0.878 & 0\\
+Global DP prototypes & 0.888 & 0.911 & 4\\
+Inverse-variance fusion (no shift) & 0.883 & 0.909 & 4\\
+Scalar gap-based shrinkage & 0.883 & 0.896 & 3\\
+Per-peer similarity weighting & 0.887 & 0.900 & 3\\
+PrivFuse v6 (LW) & 0.889 & 0.911 & 4\\
+PrivFuse (adaptive covariance) & 0.880 & 0.912 & 3\\
+PrivFuse-or-local (post-release decision) & 0.881 & 0.912 & 4\\
+PrivFuse-or-local (pre-release decision) & 0.880 & 0.912 & 3\\
+Oracle scalar fusion$^\dagger$ & 0.878 & 0.892 & 3\\
+Oracle spectral fusion$^\dagger$ & 0.917 & 0.927 & 5\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Robustness of the eleven methods over the six dataset $\times$ local-size settings ($\varepsilon=1$). Gap: difference in average BACC to the best method of each setting (mean and worst case, percentage points). Neg.: share of (institution, run) pairs in which the method is below Local LR. Worst inst.: most negative institution-level mean difference to Local LR. Rank: median (range) over runs of the rank by average BACC. Our estimators are shaded. TCGA-CRC-DX is evaluated on the institutions whose test set contains both classes; values with all 23 institutions (pre-specified endpoint) are given in parentheses for the gaps.}\label{tab:robust}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Methods & Mean gap & Worst gap & Neg. (\%) & Worst inst. & Rank\\
+\midrule
+Local LR & 6.98 (3.50) & 13.89 (7.96) & -- & -- & 10 (1--11)\\
+Local LDA & 7.23 (3.81) & 12.99 (6.85) & 46 & $-8.5$ & 10 (4--11)\\
+DPPL & 0.94 (3.82) & 3.55 (9.14) & 32 & $-17.8$ & 2 (1--11)\\
+FedProto-DP & 5.19 (3.50) & 11.46 (11.46) & 47 & $-19.8$ & 7 (2--11)\\
+Global-DP & 3.90 (2.47) & 9.47 (9.47) & 40 & $-19.2$ & 3 (1--10)\\
+Scalar-Shrink & 4.15 (2.70) & 8.44 (4.82) & 38 & $-8.1$ & 7 (2--11)\\
+Peer-Weight & 3.58 (1.82) & 7.77 (3.48) & 36 & $-6.8$ & 5 (1--10)\\
+DP-FedAvg+FT & 5.05 (1.84) & 10.81 (7.36) & 26 & $-5.4$ & 7 (1--11)\\
+\rowcolor{oursbg}EB-Shrink (ours) & 3.54 (2.54) & 7.92 (5.91) & 35 & $-8.1$ & 5 (1--9)\\
+\rowcolor{oursbg}EB-Shrink+OC (ours) & 3.09 (2.09) & 6.58 (5.12) & 34 & $-7.9$ & 5 (1--9)\\
+\rowcolor{oursbg}PrivFuse (ours) & 3.22 (2.02) & 7.18 (5.23) & 34 & $-8.3$ & 5 (1--9)\\
+\bottomrule
+\end{tabular}}
+\end{table}

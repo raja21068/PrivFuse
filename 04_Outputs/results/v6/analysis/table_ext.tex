@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Discriminative extensions (post hoc, Deviation~4): differences in center-mean balanced accuracy (BiomedCLIP, $d=64$, official test, 20 repetitions). DP-FedAvg+FT is a privacy-matched 30-round baseline followed by local fine-tuning; it needs 30 communication rounds instead of one release.}\label{tab:ext}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Contrast & $n_b$=16 & $n_b$=32 & $n_b$=64 & $n_b$=128 & $n_b$=256 & $n_b$=all\\
+\midrule
+Anchored LR: PrivFuse prior $-$ local prior, $\varepsilon$=1 & +0.042 & +0.019 & +0.013 & +0.001 & +0.003 & -0.012\\
+Anchored LR: PrivFuse prior $-$ local prior, $\varepsilon$=4 & +0.092 & +0.056 & +0.030 & +0.022 & +0.016 & -0.010\\
+Anchored LR (PrivFuse prior) $-$ local LR, $\varepsilon$=1 & +0.026 & +0.005 & -0.016 & -0.016 & -0.013 & +0.001\\
+Anchored LR (PrivFuse prior) $-$ local LR, $\varepsilon$=4 & +0.077 & +0.042 & +0.001 & +0.005 & -0.001 & +0.002\\
+DP-FedAvg+FT $-$ local LR, $\varepsilon$=1 & -0.024 & -0.019 & -0.007 & -0.004 & -0.004 & +0.001\\
+DP-FedAvg+FT $-$ local LR, $\varepsilon$=4 & -0.025 & -0.016 & -0.006 & -0.004 & -0.004 & -0.001\\
+Anchored LR (PrivFuse prior) $-$ DP-FedAvg+FT, $\varepsilon$=1 & +0.051 & +0.025 & -0.009 & -0.012 & -0.009 & +0.000\\
+Anchored LR (PrivFuse prior) $-$ DP-FedAvg+FT, $\varepsilon$=4 & +0.102 & +0.058 & +0.007 & +0.009 & +0.003 & +0.003\\
+\bottomrule
+\end{tabular}}
+\end{table}

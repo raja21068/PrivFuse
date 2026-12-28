@@ -1,0 +1,18 @@
+{
+ "features": "features/fedisic_biomedclip.npz",
+ "out": "../04_Outputs/results/r1/seed20261017_fi.csv",
+ "d": 64,
+ "proj_seed": 20261017,
+ "eps": [
+  1.0
+ ],
+ "budgets": [
+  16,
+  64
+ ],
+ "reps": 20,
+ "workers": 10,
+ "baselines": false,
+ "dev": false,
+ "K": 8
+}

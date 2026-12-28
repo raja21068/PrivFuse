@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{As Table~\ref{tab:primary} with CLIP ViT-L/14-336 features (secondary encoder).}\label{tab:primary_clip}
+{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & C0 & C1 & C2 & C3 & C4 & C5 & Mean\\
+\midrule
+Local LR & 0.254 & 0.302 & 0.357 & 0.288 & 0.537 & 0.272 & 0.335\\
+Local LDA & 0.238 & 0.276 & 0.280 & 0.272 & 0.484 & 0.319 & 0.311\\
+DPPL-style cosine & 0.258 & 0.334 & 0.266 & 0.266 & 0.389 & 0.354 & 0.311\\
+Global DP prototypes (LDA) & 0.239 & 0.258 & 0.225 & 0.195 & 0.398 & 0.258 & 0.262\\
+Count-weighted fusion & 0.167 & 0.278 & 0.204 & 0.182 & 0.396 & 0.269 & 0.249\\
+PrivFuse (proposed) & 0.240 & 0.332 & 0.307 & 0.292 & 0.438 & 0.313 & 0.320\\
+PrivFuse + audit gate & 0.239 & 0.276 & 0.280 & 0.272 & 0.484 & 0.319 & 0.312\\
+RiskCoupled v5 + gate & 0.164 & 0.200 & 0.145 & 0.168 & 0.347 & 0.250 & 0.212\\
+Pooled LR (non-private ref.) & 0.337 & 0.518 & 0.528 & 0.281 & 0.390 & 0.693 & 0.458\\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\caption{Exact conditional risk of the truncated ratio estimator (Lemma~\ref{lem:ratio}).}\label{tab:ratio}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{cccc}
+\toprule
+$N/\sqrt V$ & Probability of passing & Exact risk / first-order risk & Bias coefficient of $m$\\
+\midrule
+4 & 0.841 & 0.953 & $-0.0359$\\
+6 & 0.999 & 1.095 & 0.0289\\
+10 & 1.000 & 1.032 & 0.0103\\
+20 & 1.000 & 1.008 & 0.0025\\
+50 & 1.000 & 1.001 & 0.0004\\
+100 & 1.000 & 1.000 & 0.0001\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.96\textwidth}{\scriptsize $d=64$, $\|m\|^2=0.85$, $\tau=3\sqrt V$. The first-order risk is $V(d+\|m\|^2)/N^2$.}
+\end{table}

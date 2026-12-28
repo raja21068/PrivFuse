@@ -1,0 +1,218 @@
+{
+ "check_FI": [
+  0.0,
+  5040
+ ],
+ "check_CA": [
+  0.0,
+  4200
+ ],
+ "check_TC": [
+  0.0,
+  920
+ ],
+ "check_TC_lr": [
+  0.0,
+  920
+ ],
+ "FI_16_avg": {
+  "count_fusion": 27.31,
+  "dp_global_lda": 29.73,
+  "dpfedavg_ft": 26.18,
+  "dppl_cosine": 33.54,
+  "local_lda": 27.08,
+  "local_lr": 28.6,
+  "peer_sim": 30.06,
+  "privfuse_oc": 31.47,
+  "scalar_eb": 29.62
+ },
+ "FI_16_rank": {
+  "count_fusion": 7.0,
+  "dp_global_lda": 4.0,
+  "dpfedavg_ft": 9.0,
+  "dppl_cosine": 1.0,
+  "local_lda": 8.0,
+  "local_lr": 6.0,
+  "peer_sim": 3.0,
+  "privfuse_oc": 2.0,
+  "scalar_eb": 5.0
+ },
+ "FI_64_avg": {
+  "count_fusion": 25.62,
+  "dp_global_lda": 27.61,
+  "dpfedavg_ft": 36.39,
+  "dppl_cosine": 33.54,
+  "local_lda": 34.02,
+  "local_lr": 37.08,
+  "peer_sim": 35.48,
+  "privfuse_oc": 35.56,
+  "scalar_eb": 34.92
+ },
+ "FI_64_rank": {
+  "count_fusion": 9.0,
+  "dp_global_lda": 8.0,
+  "dpfedavg_ft": 2.0,
+  "dppl_cosine": 7.0,
+  "local_lda": 6.0,
+  "local_lr": 1.0,
+  "peer_sim": 4.0,
+  "privfuse_oc": 3.0,
+  "scalar_eb": 5.0
+ },
+ "CA_16_avg": {
+  "count_fusion": 88.02,
+  "dp_global_lda": 88.49,
+  "dpfedavg_ft": 87.16,
+  "dppl_cosine": 87.84,
+  "local_lda": 81.64,
+  "local_lr": 80.53,
+  "peer_sim": 87.1,
+  "privfuse_oc": 87.45,
+  "scalar_eb": 86.9
+ },
+ "CA_16_rank": {
+  "count_fusion": 2.0,
+  "dp_global_lda": 1.0,
+  "dpfedavg_ft": 5.0,
+  "dppl_cosine": 3.0,
+  "local_lda": 8.0,
+  "local_lr": 9.0,
+  "peer_sim": 6.0,
+  "privfuse_oc": 4.0,
+  "scalar_eb": 7.0
+ },
+ "CA_64_avg": {
+  "count_fusion": 88.13,
+  "dp_global_lda": 88.79,
+  "dpfedavg_ft": 89.31,
+  "dppl_cosine": 87.84,
+  "local_lda": 87.14,
+  "local_lr": 87.34,
+  "peer_sim": 88.66,
+  "privfuse_oc": 88.93,
+  "scalar_eb": 88.25
+ },
+ "CA_64_rank": {
+  "count_fusion": 6.0,
+  "dp_global_lda": 3.0,
+  "dpfedavg_ft": 1.0,
+  "dppl_cosine": 7.0,
+  "local_lda": 9.0,
+  "local_lr": 8.0,
+  "peer_sim": 4.0,
+  "privfuse_oc": 2.0,
+  "scalar_eb": 5.0
+ },
+ "TC_16_avg": {
+  "count_fusion": 68.86,
+  "dp_global_lda": 69.4,
+  "dpfedavg_ft": 70.41,
+  "dppl_cosine": 62.32,
+  "local_lda": 67.72,
+  "local_lr": 67.32,
+  "peer_sim": 67.53,
+  "privfuse_oc": 65.18,
+  "scalar_eb": 65.6
+ },
+ "TC_16_rank": {
+  "count_fusion": 3.0,
+  "dp_global_lda": 2.0,
+  "dpfedavg_ft": 1.0,
+  "dppl_cosine": 9.0,
+  "local_lda": 4.0,
+  "local_lr": 6.0,
+  "peer_sim": 5.0,
+  "privfuse_oc": 8.0,
+  "scalar_eb": 7.0
+ },
+ "TC_64_avg": {
+  "count_fusion": 71.37,
+  "dp_global_lda": 71.46,
+  "dpfedavg_ft": 69.79,
+  "dppl_cosine": 62.32,
+  "local_lda": 69.84,
+  "local_lr": 68.4,
+  "peer_sim": 70.55,
+  "privfuse_oc": 69.57,
+  "scalar_eb": 68.79
+ },
+ "TC_64_rank": {
+  "count_fusion": 2.0,
+  "dp_global_lda": 1.0,
+  "dpfedavg_ft": 5.0,
+  "dppl_cosine": 9.0,
+  "local_lda": 4.0,
+  "local_lr": 8.0,
+  "peer_sim": 3.0,
+  "privfuse_oc": 6.0,
+  "scalar_eb": 7.0
+ },
+ "gap_to_best": {
+  "FI_16": {
+   "count_fusion": -6.23,
+   "dp_global_lda": -3.81,
+   "dpfedavg_ft": -7.36,
+   "dppl_cosine": 0.0,
+   "local_lda": -6.46,
+   "local_lr": -4.94,
+   "peer_sim": -3.48,
+   "privfuse_oc": -2.07,
+   "scalar_eb": -3.92
+  },
+  "FI_64": {
+   "count_fusion": -11.46,
+   "dp_global_lda": -9.47,
+   "dpfedavg_ft": -0.69,
+   "dppl_cosine": -3.54,
+   "local_lda": -3.06,
+   "local_lr": 0.0,
+   "peer_sim": -1.6,
+   "privfuse_oc": -1.52,
+   "scalar_eb": -2.16
+  },
+  "CA_16": {
+   "count_fusion": -0.47,
+   "dp_global_lda": 0.0,
+   "dpfedavg_ft": -1.33,
+   "dppl_cosine": -0.65,
+   "local_lda": -6.85,
+   "local_lr": -7.96,
+   "peer_sim": -1.39,
+   "privfuse_oc": -1.04,
+   "scalar_eb": -1.59
+  },
+  "CA_64": {
+   "count_fusion": -1.18,
+   "dp_global_lda": -0.52,
+   "dpfedavg_ft": 0.0,
+   "dppl_cosine": -1.47,
+   "local_lda": -2.17,
+   "local_lr": -1.97,
+   "peer_sim": -0.65,
+   "privfuse_oc": -0.38,
+   "scalar_eb": -1.06
+  },
+  "TC_16": {
+   "count_fusion": -1.55,
+   "dp_global_lda": -1.01,
+   "dpfedavg_ft": 0.0,
+   "dppl_cosine": -8.09,
+   "local_lda": -2.69,
+   "local_lr": -3.09,
+   "peer_sim": -2.88,
+   "privfuse_oc": -5.23,
+   "scalar_eb": -4.81
+  },
+  "TC_64": {
+   "count_fusion": -0.09,
+   "dp_global_lda": 0.0,
+   "dpfedavg_ft": -1.67,
+   "dppl_cosine": -9.14,
+   "local_lda": -1.62,
+   "local_lr": -3.06,
+   "peer_sim": -0.91,
+   "privfuse_oc": -1.89,
+   "scalar_eb": -2.67
+  }
+ }
+}

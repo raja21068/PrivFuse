@@ -1,0 +1,31 @@
+center,contrast,diff,lo,hi,n_test
+0,P1: vs local LDA,0.0069,0.0038,0.01,2483
+0,P2: vs global DP prototypes,0.0034,-0.0028,0.0094,2483
+0,P3: vs count-weighted fusion,0.0922,0.0853,0.0991,2483
+0,vs local LR,0.0065,-0.0008,0.0132,2483
+0,vs DPPL-style cosine,0.0018,-0.0074,0.0107,2483
+1,P1: vs local LDA,0.0817,0.0012,0.1546,791
+1,P2: vs global DP prototypes,0.1136,0.0745,0.155,791
+1,P3: vs count-weighted fusion,0.1043,0.0721,0.1401,791
+1,vs local LR,0.0413,-0.0308,0.102,791
+1,vs DPPL-style cosine,0.053,-0.0195,0.1401,791
+2,P1: vs local LDA,0.0519,0.0161,0.0618,672
+2,P2: vs global DP prototypes,0.1243,0.0898,0.1385,672
+2,P3: vs count-weighted fusion,0.141,0.1085,0.1553,672
+2,vs local LR,-0.003,-0.0412,0.0116,672
+2,vs DPPL-style cosine,-0.0552,-0.0743,0.0493,672
+3,P1: vs local LDA,0.0049,-0.0074,0.0175,452
+3,P2: vs global DP prototypes,0.1052,0.0885,0.1234,452
+3,P3: vs count-weighted fusion,0.1248,0.1068,0.143,452
+3,vs local LR,-0.0016,-0.0174,0.015,452
+3,vs DPPL-style cosine,0.0669,0.0463,0.0883,452
+4,P1: vs local LDA,-0.0476,-0.0779,-0.0182,164
+4,P2: vs global DP prototypes,0.1093,0.0676,0.1508,164
+4,P3: vs count-weighted fusion,0.1153,0.0728,0.1565,164
+4,vs local LR,-0.0831,-0.1323,-0.038,164
+4,vs DPPL-style cosine,0.095,0.0406,0.149,164
+5,P1: vs local LDA,-0.0049,-0.0369,0.0304,88
+5,P2: vs global DP prototypes,0.0214,-0.0063,0.0547,88
+5,P3: vs count-weighted fusion,0.019,-0.0123,0.0552,88
+5,vs local LR,-0.0512,-0.0936,0.066,88
+5,vs DPPL-style cosine,-0.0398,-0.1616,0.0423,88

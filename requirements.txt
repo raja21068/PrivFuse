@@ -1,0 +1,8 @@
+# versions used to test this package (Python 3.10)
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+pandas==2.3.3
+statsmodels==0.14.6
+matplotlib==3.10.9
+pytest==8.4.2

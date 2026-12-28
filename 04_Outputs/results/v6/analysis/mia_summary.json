@@ -1,0 +1,119 @@
+{
+ "worst_case": [
+  {
+   "eps": 0.25,
+   "sigma": 18.78856997353237,
+   "auc": 0.5097025625,
+   "auc_theory": 0.5212232228680439,
+   "tpr_at_fpr_0p01": 0.013,
+   "tpr_at_fpr_0p01_theory": 0.01219029922816108,
+   "dp_bound_tpr_at_fpr_0p01": 0.012850254166877413,
+   "max_violation_resolvable": 0.001343517082932913
+  },
+  {
+   "eps": 0.5,
+   "sigma": 9.94450465286569,
+   "auc": 0.5456025,
+   "auc_theory": 0.5400493506091656,
+   "tpr_at_fpr_0p01": 0.01225,
+   "tpr_at_fpr_0p01_theory": 0.014476079705538427,
+   "dp_bound_tpr_at_fpr_0p01": 0.01649721270700128,
+   "max_violation_resolvable": -0.0006587212707001282
+  },
+  {
+   "eps": 1,
+   "sigma": 5.275909854174819,
+   "auc": 0.5838666875,
+   "auc_theory": 0.5751654966310309,
+   "tpr_at_fpr_0p01": 0.0215,
+   "tpr_at_fpr_0p01_theory": 0.019780827952775512,
+   "dp_bound_tpr_at_fpr_0p01": 0.027192818284590452,
+   "max_violation_resolvable": -0.0013057045711476131
+  },
+  {
+   "eps": 2,
+   "sigma": 2.819676601457357,
+   "auc": 0.64871975,
+   "auc_theory": 0.6385743183655812,
+   "tpr_at_fpr_0p01": 0.029,
+   "tpr_at_fpr_0p01_theory": 0.03401589590541728,
+   "dp_bound_tpr_at_fpr_0p01": 0.0739005609893065,
+   "max_violation_resolvable": -0.005551792074197988
+  },
+  {
+   "eps": 4,
+   "sigma": 1.5289937507119014,
+   "auc": 0.7469886875,
+   "auc_theory": 0.7434521213721463,
+   "tpr_at_fpr_0p01": 0.079,
+   "tpr_at_fpr_0p01_theory": 0.08054470932252161,
+   "dp_bound_tpr_at_fpr_0p01": 0.5459915003314423,
+   "max_violation_resolvable": -0.03320861252485818
+  },
+  {
+   "eps": 8,
+   "sigma": 0.8488520944343773,
+   "auc": 0.8737610000000001,
+   "auc_theory": 0.8806139620530353,
+   "tpr_at_fpr_0p01": 0.23025,
+   "tpr_at_fpr_0p01_theory": 0.2545251228843194,
+   "dp_bound_tpr_at_fpr_0p01": 1.0,
+   "max_violation_resolvable": -2.2199784902812962
+  }
+ ],
+ "realistic": [
+  {
+   "eps": 0.25,
+   "auc_per_center": [
+    0.4991,
+    0.5062,
+    0.488,
+    0.5255,
+    0.5622,
+    0.5081
+   ],
+   "auc_mean": 0.5148440856332391,
+   "auc_max": 0.5621671941910259
+  },
+  {
+   "eps": 1,
+   "auc_per_center": [
+    0.4999,
+    0.5061,
+    0.4874,
+    0.5112,
+    0.5228,
+    0.5197
+   ],
+   "auc_mean": 0.5078383275681444,
+   "auc_max": 0.5227615900204803
+  },
+  {
+   "eps": 4,
+   "auc_per_center": [
+    0.4992,
+    0.5078,
+    0.4887,
+    0.5052,
+    0.5037,
+    0.5492
+   ],
+   "auc_mean": 0.5089694401961,
+   "auc_max": 0.5491614866614867
+  },
+  {
+   "eps": Infinity,
+   "auc_per_center": [
+    0.4991,
+    0.5117,
+    0.4937,
+    0.4977,
+    0.5007,
+    0.5681
+   ],
+   "auc_mean": 0.5118541532438275,
+   "auc_max": 0.5681332556332558
+  }
+ ],
+ "note": "Worst-case attack on center C5 (smallest); realistic attack on all centers, 20 releases each. Realistic AUC at eps=inf measures leakage of the exact class mean itself."
+}

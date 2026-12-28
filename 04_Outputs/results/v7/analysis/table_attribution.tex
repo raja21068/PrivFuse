@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Attribution at $\varepsilon=1$, $n_b=64$: a $2\times2$ factorial of prototypes (local means vs PrivFuse-fused) and LDA covariance (Ledoit--Wolf vs isotropic), all other components identical. Columns 2--6: site-mean balanced accuracy. Columns 7--10: mixed-model estimates (random site intercept) of the fusion effect (fused $-$ local at fixed covariance) and of the covariance effect (isotropic $-$ LW at fixed prototypes); 95\% intervals in the text.}\label{tab:attrib}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & loc/LW & loc/iso & fus/LW & fus/iso & local LR & fusion|LW & fusion|iso & cov.|local & cov.|fused\\
+\midrule
+Fed-ISIC2019 & 0.340 & 0.357 & 0.356 & 0.394 & 0.371 & +0.015 & +0.036 & +0.017 & +0.038\\
+Camelyon17-WILDS & 0.871 & 0.860 & 0.889 & 0.880 & 0.873 & +0.018 & +0.019 & -0.011 & -0.009\\
+TCGA-CRC-DX & 0.698 & 0.681 & 0.696 & 0.681 & 0.684 & -0.003 & +0.000 & -0.018 & -0.014\\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,13 @@
+,random,shared,random_mahal,shared_mahal
+Scalar plug-in (DP-aware),0.6507,0.6537,0.8274,1.0332
+Scalar plug-in (DP-unaware),0.6517,0.6547,0.8326,1.04
+Inverse-variance (no shift),1.9795,1.9822,4.3093,7.6901
+Oracle scalar,0.6106,0.6108,0.8192,1.0518
+"Spectral, LW, proportional shift",0.643,0.6476,0.7877,0.9546
+"Spectral, LW, own-gap shift",0.7416,0.6834,0.8372,0.7714
+"Spectral, LW, shared shift profile",0.666,0.5464,0.7678,0.6392
+"Spectral, isotropic cov.",0.6507,0.6537,0.8274,1.0332
+"Spectral, isotropic, shared profile",0.6959,0.6244,0.9255,0.9788
+"Spectral, true $\Sigma$, proportional",0.6244,0.6279,0.7861,0.9519
+"Spectral, true $\Sigma$, shared profile",0.6364,0.3812,0.723,0.4385
+Oracle spectral,0.4885,0.3083,0.5613,0.3403

@@ -1,0 +1,19 @@
+{
+ "features": "features/fedisic_biomedclip.npz",
+ "out": "../04_Outputs/results/r1/dev_gamma.csv",
+ "d": 64,
+ "proj_seed": 20261012,
+ "eps": [
+  1.0,
+  4.0
+ ],
+ "budgets": [
+  16,
+  64
+ ],
+ "reps": 5,
+ "workers": 5,
+ "baselines": true,
+ "dev": true,
+ "K": 8
+}

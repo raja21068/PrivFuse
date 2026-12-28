@@ -1,0 +1,5 @@
+dataset,sites,images,smallest_site,largest_site,test_images,sites_two_class,test_images_two_class,tsne_images
+fedisic,6,23247,439,12413,4650,0,0,4000
+camelyon,5,25800,4200,6000,7800,5,7800,4000
+tcga,23,49806,237,9993,15163,10,10889,0
+tcga_stad,12,62741,656,18184,19483,5,13036,0

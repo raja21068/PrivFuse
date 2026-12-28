@@ -1,0 +1,39 @@
+\begin{table*}[t]
+\centering
+\caption{Paired gains over local learning at the 21 development institutions ($\varepsilon=1$). Gain: mean paired difference in BACC (points), averaged over 20 runs per institution, with a 95\% bootstrap interval over institutions, stratified by dataset. Local LDA uses the same classifier and covariance estimate as the fusion methods, so the gain over it measures the effect of sharing. Harmed: share of institutions with lower BACC than Local LR; Worst: lowest institution-level difference to Local LR. Exploratory; no correction for multiple comparisons.}\label{tab:negtransfer}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{$n_b=16$} & \multicolumn{4}{c}{$n_b=64$}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Method & Gain over Local LDA & Gain over Local LR & Harmed (\%) & Worst & Gain over Local LDA & Gain over Local LR & Harmed (\%) & Worst\\
+\midrule
+\multicolumn{9}{l}{\emph{No sharing}}\\
+Local LR & $-0.3$ [$-0.9$, $0.4$] & -- & -- & -- & $0.3$ [$-1.6$, $2.0$] & -- & -- & --\\
+Local LDA & -- & $0.3$ [$-0.4$, $0.9$] & 38 & $-2.8$ & -- & $-0.3$ [$-2.0$, $1.6$] & 67 & $-8.5$\\
+\midrule
+\multicolumn{9}{l}{\emph{Private pooling, peer packets only}}\\
+DPPL & $7.3$ [$3.1$, $11.1$] & $7.6$ [$3.2$, $11.6$] & 29 & $-12.8$ & $3.5$ [$-0.6$, $7.1$] & $3.2$ [$-1.3$, $7.4$] & 52 & $-21.7$\\
+Global-DP & $5.1$ [$2.1$, $8.2$] & $5.4$ [$2.0$, $8.8$] & 24 & $-10.0$ & $0.5$ [$-2.3$, $3.4$] & $0.2$ [$-3.5$, $4.0$] & 52 & $-20.0$\\
+DP Gaussian head & $7.2$ [$4.3$, $9.9$] & $7.5$ [$4.3$, $10.5$] & 14 & $-10.9$ & $3.4$ [$0.5$, $5.9$] & $3.1$ [$-0.3$, $6.2$] & 38 & $-19.9$\\
+DP-FedPFT & $3.1$ [$0.5$, $5.5$] & $3.3$ [$0.7$, $5.8$] & 24 & $-16.5$ & $-0.8$ [$-3.6$, $2.0$] & $-1.1$ [$-3.8$, $1.4$] & 57 & $-25.4$\\
+FedProto-style & $5.1$ [$2.1$, $8.2$] & $5.4$ [$2.0$, $8.9$] & 24 & $-10.0$ & $0.5$ [$-2.2$, $3.4$] & $0.2$ [$-3.5$, $4.1$] & 52 & $-19.8$\\
+\midrule
+\multicolumn{9}{l}{\emph{Private pooling, all packets including the target's own}}\\
+DPPL & $9.5$ [$5.5$, $13.2$] & $9.8$ [$5.5$, $13.7$] & 10 & $-11.4$ & $5.7$ [$1.9$, $9.2$] & $5.4$ [$1.0$, $9.5$] & 29 & $-17.8$\\
+Global-DP & $6.6$ [$3.6$, $9.5$] & $6.8$ [$3.4$, $10.2$] & 19 & $-9.4$ & $1.7$ [$-1.2$, $4.7$] & $1.3$ [$-2.6$, $5.4$] & 48 & $-19.2$\\
+DP Gaussian head & $8.7$ [$5.7$, $11.2$] & $8.9$ [$5.7$, $11.8$] & 10 & $-10.0$ & $4.8$ [$2.0$, $7.1$] & $4.5$ [$1.2$, $7.6$] & 29 & $-17.1$\\
+DP-FedPFT & $4.9$ [$2.6$, $7.0$] & $5.1$ [$2.7$, $7.4$] & 10 & $-9.8$ & $1.1$ [$-1.2$, $3.3$] & $0.7$ [$-1.7$, $3.0$] & 43 & $-17.9$\\
+\midrule
+\multicolumn{9}{l}{\emph{Personalized methods, peers and local samples}}\\
+DP-FedAvg+FT & $2.4$ [$1.4$, $3.5$] & $2.7$ [$1.6$, $4.0$] & 29 & $-5.4$ & $1.7$ [$0.1$, $3.2$] & $1.4$ [$0.7$, $2.2$] & 19 & $-1.9$\\
+Scalar-Shrink & $4.1$ [$1.9$, $6.7$] & $4.4$ [$1.9$, $7.2$] & 19 & $-7.9$ & $2.5$ [$0.3$, $5.5$] & $2.2$ [$-1.0$, $5.7$] & 52 & $-8.1$\\
+FedFomo-style & $4.6$ [$2.9$, $6.3$] & $4.9$ [$2.8$, $7.0$] & 14 & $-3.9$ & $3.3$ [$1.4$, $5.1$] & $3.0$ [$0.1$, $6.1$] & 48 & $-6.8$\\
+\rowcolor{oursbg}EB-Shrink (ours) & $4.9$ [$2.5$, $7.4$] & $5.1$ [$2.5$, $7.8$] & 19 & $-7.9$ & $3.0$ [$0.7$, $6.0$] & $2.7$ [$-0.5$, $6.2$] & 38 & $-8.1$\\
+\rowcolor{oursbg}EB-Shrink+OC (ours) & $5.7$ [$3.4$, $8.1$] & $6.0$ [$3.4$, $8.6$] & 19 & $-6.5$ & $3.3$ [$1.2$, $5.2$] & $2.9$ [$0.0$, $6.0$] & 33 & $-7.9$\\
+\rowcolor{oursbg}PrivFuse (ours) & $5.4$ [$3.2$, $7.6$] & $5.7$ [$3.2$, $8.2$] & 19 & $-6.9$ & $3.1$ [$1.2$, $4.9$] & $2.8$ [$-0.1$, $5.7$] & 33 & $-8.3$\\
+\bottomrule
+\end{tabular}}
+\end{table*}

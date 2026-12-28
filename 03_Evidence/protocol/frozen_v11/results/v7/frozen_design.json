@@ -1,0 +1,176 @@
+{
+ "n_star": 128,
+ "alloc": "prop",
+ "dc": false,
+ "dev_ranking": [
+  {
+   "n_star": 128,
+   "alloc": "prop",
+   "dc": false,
+   "dev_bacc": 0.4186
+  },
+  {
+   "n_star": 128,
+   "alloc": "prop",
+   "dc": true,
+   "dev_bacc": 0.4186
+  },
+  {
+   "n_star": 64,
+   "alloc": "prop",
+   "dc": true,
+   "dev_bacc": 0.4168
+  },
+  {
+   "n_star": 64,
+   "alloc": "prop",
+   "dc": false,
+   "dev_bacc": 0.4166
+  },
+  {
+   "n_star": 32,
+   "alloc": "prop",
+   "dc": true,
+   "dev_bacc": 0.4128
+  },
+  {
+   "n_star": 128,
+   "alloc": "shared",
+   "dc": true,
+   "dev_bacc": 0.4126
+  },
+  {
+   "n_star": 32,
+   "alloc": "prop",
+   "dc": false,
+   "dev_bacc": 0.4122
+  },
+  {
+   "n_star": 128,
+   "alloc": "shared",
+   "dc": false,
+   "dev_bacc": 0.4115
+  },
+  {
+   "n_star": 64,
+   "alloc": "shared",
+   "dc": true,
+   "dev_bacc": 0.4102
+  },
+  {
+   "n_star": 16,
+   "alloc": "prop",
+   "dc": true,
+   "dev_bacc": 0.4088
+  },
+  {
+   "n_star": 64,
+   "alloc": "shared",
+   "dc": false,
+   "dev_bacc": 0.4088
+  },
+  {
+   "n_star": 16,
+   "alloc": "prop",
+   "dc": false,
+   "dev_bacc": 0.4082
+  },
+  {
+   "n_star": 10000000,
+   "alloc": "prop",
+   "dc": false,
+   "dev_bacc": 0.4081
+  },
+  {
+   "n_star": 10000000,
+   "alloc": "prop",
+   "dc": true,
+   "dev_bacc": 0.4081
+  },
+  {
+   "n_star": 0,
+   "alloc": "prop",
+   "dc": true,
+   "dev_bacc": 0.4072
+  },
+  {
+   "n_star": 0,
+   "alloc": "prop",
+   "dc": false,
+   "dev_bacc": 0.4058
+  },
+  {
+   "n_star": 32,
+   "alloc": "shared",
+   "dc": true,
+   "dev_bacc": 0.4054
+  },
+  {
+   "n_star": 10000000,
+   "alloc": "shared",
+   "dc": true,
+   "dev_bacc": 0.4045
+  },
+  {
+   "n_star": 10000000,
+   "alloc": "shared",
+   "dc": false,
+   "dev_bacc": 0.4038
+  },
+  {
+   "n_star": 32,
+   "alloc": "shared",
+   "dc": false,
+   "dev_bacc": 0.4038
+  },
+  {
+   "n_star": 16,
+   "alloc": "shared",
+   "dc": true,
+   "dev_bacc": 0.4007
+  },
+  {
+   "n_star": 16,
+   "alloc": "shared",
+   "dc": false,
+   "dev_bacc": 0.3995
+  },
+  {
+   "n_star": 0,
+   "alloc": "shared",
+   "dc": true,
+   "dev_bacc": 0.3987
+  },
+  {
+   "n_star": 0,
+   "alloc": "shared",
+   "dc": false,
+   "dev_bacc": 0.3973
+  }
+ ],
+ "decision_post": {
+  "coef": [
+   0.7209407977868721,
+   0.20317327034284852
+  ],
+  "intercept": -0.3228911234571214,
+  "features": [
+   "logit(post_score)",
+   "log n_b"
+  ]
+ },
+ "decision_pre": {
+  "coef": [
+   0.06799020888789675,
+   -0.012901826120353881
+  ],
+  "intercept": 0.31589736928053525,
+  "features": [
+   "logit(pre_score)",
+   "log n_b"
+  ]
+ },
+ "dev_base_rate": 0.5912698412698413,
+ "n_dev_cells": 252,
+ "frozen_at": "13 Oct 2026, before any v7 test run"
+}

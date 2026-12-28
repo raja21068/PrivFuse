@@ -1,0 +1,23 @@
+{
+ "excluding_zero": {
+  "P1: vs local LDA": 4,
+  "P2: vs global DP prototypes": 4,
+  "P3: vs count-weighted fusion": 5,
+  "vs local LR": 1,
+  "vs DPPL-style cosine": 2
+ },
+ "positive": {
+  "P1: vs local LDA": 3,
+  "P2: vs global DP prototypes": 4,
+  "P3: vs count-weighted fusion": 5,
+  "vs local LR": 0,
+  "vs DPPL-style cosine": 2
+ },
+ "negative": {
+  "P1: vs local LDA": 1,
+  "P2: vs global DP prototypes": 0,
+  "P3: vs count-weighted fusion": 0,
+  "vs local LR": 1,
+  "vs DPPL-style cosine": 0
+ }
+}

@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{TCGA-CRC-DX: site-level summary of balanced accuracy at $\varepsilon=1$, $n_b=64$ over 23 sites (mean over 20 repetitions per site). $^\dagger$Oracle rows use test-set class means and are not feasible.}\label{tab:v7sumTC}
+\begin{tabular}{lrrr}
+\toprule
+ & Mean & Median & Sites $>$ local LR\\
+\midrule
+Local LR & 0.684 & 0.576 & 0\\
+Local LDA (LW) & 0.698 & 0.576 & 7\\
+Local LDA (isotropic) & 0.681 & 0.568 & 5\\
+Global DP prototypes & 0.715 & 0.698 & 11\\
+Inverse-variance fusion (no shift) & 0.704 & 0.694 & 9\\
+Scalar gap-based shrinkage & 0.688 & 0.643 & 10\\
+Per-peer similarity weighting & 0.706 & 0.642 & 11\\
+PrivFuse v6 (LW) & 0.696 & 0.634 & 10\\
+PrivFuse (adaptive covariance) & 0.681 & 0.600 & 9\\
+PrivFuse-or-local (post-release decision) & 0.682 & 0.600 & 9\\
+PrivFuse-or-local (pre-release decision) & 0.681 & 0.600 & 9\\
+Oracle scalar fusion$^\dagger$ & 0.702 & 0.691 & 14\\
+Oracle spectral fusion$^\dagger$ & 0.765 & 0.763 & 14\\
+\bottomrule
+\end{tabular}
+\end{table}

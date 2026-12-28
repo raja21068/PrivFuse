@@ -1,0 +1,2 @@
+# keep every file byte for byte, so that MANIFEST_SHA256.txt stays valid
+* -text

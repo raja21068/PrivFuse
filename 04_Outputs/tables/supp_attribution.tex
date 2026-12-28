@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\caption{Separation of the effects of sharing and of the covariance estimate ($\varepsilon=1$, $n_b=64$).}\label{tab:attrib}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+ & \multicolumn{5}{c}{BACC (\%)} & \multicolumn{2}{c}{Fusion effect} & \multicolumn{2}{c}{Covariance effect}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+ & Local & Local & Fused & Fused & Local & & & Local & Fused\\
+Dataset & LW & Iso & LW & Iso & LR & LW & Iso & prototypes & prototypes\\
+\midrule
+Fed-ISIC2019 & 34.0 & 35.7 & 35.6 & 39.4 & 37.1 & 1.5 & 3.6 & 1.7 & 3.8\\
+Camelyon17 & 87.1 & 86.0 & 88.9 & 88.0 & 87.3 & 1.8 & 1.9 & $-1.1$ & $-0.9$\\
+TCGA-CRC-DX & 69.8 & 68.1 & 69.6 & 68.1 & 68.4 & $-0.3$ & 0.0 & $-1.8$ & $-1.4$\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.96\textwidth}{\scriptsize LW: Ledoit--Wolf covariance. Iso: isotropic covariance. The effects are given in points of BACC and estimated by a mixed model with a random intercept for each institution. Their intervals are given in the text.}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Fed-ISIC2019 (BiomedCLIP): site-level summary of balanced accuracy at $\varepsilon=1$, $n_b=64$ over 6 sites (mean over 20 repetitions per site). $^\dagger$Oracle rows use test-set class means and are not feasible.}\label{tab:v7sumFI}
+\begin{tabular}{lrrr}
+\toprule
+ & Mean & Median & Sites $>$ local LR\\
+\midrule
+Local LR & 0.371 & 0.363 & 0\\
+Local LDA (LW) & 0.340 & 0.313 & 0\\
+Local LDA (isotropic) & 0.357 & 0.330 & 1\\
+Global DP prototypes & 0.276 & 0.274 & 1\\
+Inverse-variance fusion (no shift) & 0.298 & 0.294 & 0\\
+Scalar gap-based shrinkage & 0.349 & 0.330 & 0\\
+Per-peer similarity weighting & 0.355 & 0.346 & 1\\
+PrivFuse v6 (LW) & 0.356 & 0.336 & 2\\
+PrivFuse (adaptive covariance) & 0.394 & 0.395 & 5\\
+PrivFuse-or-local (post-release decision) & 0.384 & 0.392 & 4\\
+PrivFuse-or-local (pre-release decision) & 0.394 & 0.395 & 5\\
+Oracle scalar fusion$^\dagger$ & 0.360 & 0.335 & 3\\
+Oracle spectral fusion$^\dagger$ & 0.375 & 0.357 & 3\\
+\bottomrule
+\end{tabular}
+\end{table}

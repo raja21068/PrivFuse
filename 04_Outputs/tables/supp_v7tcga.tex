@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering
+\caption{BACC (\%) over all 23 TCGA-CRC-DX sites ($\varepsilon=1$, $n_b=64$).}\label{tab:v7sumTC}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccc}
+\toprule
+Method & Mean & Median & Sites above Local LR\\
+\midrule
+Local LR & 68.4 & 57.6 & --\\
+Local LDA & 69.8 & 57.6 & 7\\
+Local LDA, isotropic & 68.1 & 56.8 & 5\\
+Global-DP & 71.5 & 69.8 & 11\\
+Inverse-variance fusion & 70.4 & 69.4 & 9\\
+Scalar-Shrink & 68.8 & 64.3 & 10\\
+FedFomo-style & 70.6 & 64.2 & 11\\
+PrivFuse & 69.6 & 63.4 & 10\\
+PrivFuse, adaptive covariance & 68.1 & 60.0 & 9\\
+Share-or-local, after release & 68.2 & 60.0 & 9\\
+Share-or-local, before release & 68.1 & 60.0 & 9\\
+Oracle scalar fusion$^{\dagger}$ & 70.2 & 69.1 & 14\\
+Oracle direction-wise fusion$^{\dagger}$ & 76.5 & 76.3 & 14\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.96\textwidth}{\scriptsize $^{\dagger}$Weights computed from the class means of the test set; not usable in practice. Mean over 20 runs.}
+\end{table}

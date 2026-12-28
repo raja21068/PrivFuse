@@ -1,0 +1,86 @@
+{
+ "BR": {
+  "patients": 84,
+  "test_patients": 25,
+  "msimut_patients": 18,
+  "test_msimut_patients": 4,
+  "test_mss_patients": 21
+ },
+ "CD": {
+  "patients": 21,
+  "test_patients": 6,
+  "msimut_patients": 4,
+  "test_msimut_patients": 0,
+  "test_mss_patients": 6
+ },
+ "CG": {
+  "patients": 16,
+  "test_patients": 5,
+  "msimut_patients": 5,
+  "test_msimut_patients": 1,
+  "test_mss_patients": 4
+ },
+ "D7": {
+  "patients": 33,
+  "test_patients": 10,
+  "msimut_patients": 3,
+  "test_msimut_patients": 0,
+  "test_mss_patients": 10
+ },
+ "F1": {
+  "patients": 5,
+  "test_patients": 2,
+  "msimut_patients": 3,
+  "test_msimut_patients": 1,
+  "test_mss_patients": 1
+ },
+ "FP": {
+  "patients": 12,
+  "test_patients": 4,
+  "msimut_patients": 1,
+  "test_msimut_patients": 0,
+  "test_mss_patients": 4
+ },
+ "HF": {
+  "patients": 4,
+  "test_patients": 1,
+  "msimut_patients": 2,
+  "test_msimut_patients": 1,
+  "test_mss_patients": 0
+ },
+ "HU": {
+  "patients": 22,
+  "test_patients": 7,
+  "msimut_patients": 8,
+  "test_msimut_patients": 2,
+  "test_mss_patients": 5
+ },
+ "MX": {
+  "patients": 4,
+  "test_patients": 1,
+  "msimut_patients": 1,
+  "test_msimut_patients": 1,
+  "test_mss_patients": 0
+ },
+ "R5": {
+  "patients": 5,
+  "test_patients": 2,
+  "msimut_patients": 1,
+  "test_msimut_patients": 0,
+  "test_mss_patients": 2
+ },
+ "RD": {
+  "patients": 13,
+  "test_patients": 4,
+  "msimut_patients": 1,
+  "test_msimut_patients": 0,
+  "test_mss_patients": 4
+ },
+ "VQ": {
+  "patients": 54,
+  "test_patients": 16,
+  "msimut_patients": 10,
+  "test_msimut_patients": 2,
+  "test_mss_patients": 14
+ }
+}

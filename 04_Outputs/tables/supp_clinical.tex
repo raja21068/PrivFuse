@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\caption{Secondary metrics on Fed-ISIC2019 ($\varepsilon=1$, $n_b=64$).}\label{tab:clinical}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & BACC & Macro-F1 & Macro- & & \multicolumn{2}{c}{Melanoma (\%)}\\
+\cmidrule(lr){6-7}
+Method & (\%) & (\%) & AUROC & ECE & Sensitivity & Specificity\\
+\midrule
+Local LR & 37.1 & 32.8 & 0.69 & 0.26 & 31.9 & 88.2\\
+Local LDA & 34.0 & 32.9 & 0.69 & 0.29 & 34.1 & 85.8\\
+Anchored LR, local prior & 34.1 & 33.0 & 0.70 & 0.29 & 34.9 & 85.2\\
+PrivFuse & 35.6 & 32.9 & 0.73 & 0.28 & 40.0 & 84.5\\
+Anchored LR, PrivFuse prior & 35.5 & 32.8 & 0.73 & 0.29 & 40.2 & 83.9\\
+Global-DP & 27.6 & 25.2 & 0.70 & 0.33 & 27.5 & 86.8\\
+DPPL & 33.5 & 30.0 & 0.70 & -- & 24.7 & 89.9\\
+DP-FedAvg, global head & 19.8 & 14.2 & 0.70 & 0.27 & 0.1 & 99.8\\
+DP-FedAvg+FT & 36.4 & 33.3 & 0.75 & 0.27 & 29.1 & 90.0\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.96\textwidth}{\scriptsize Mean over six centers and 20 runs. ECE: expected calibration error with 15 bins, which is not defined for the cosine rule of DPPL. DP-FedAvg uses 30 rounds with the same privacy budget.}
+\end{table}

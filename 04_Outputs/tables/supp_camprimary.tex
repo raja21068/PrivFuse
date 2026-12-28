@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\caption{BACC (\%) at the five Camelyon17 hospitals with record-level privacy ($\varepsilon=1$, $n_b=64$).}\label{tab:camelyon_primary}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\toprule
+Method & A & B & C & D & E & Mean\\
+\midrule
+Local LR & 90.4 & 83.1 & 78.9 & 88.9 & \textbf{95.4} & 87.3\\
+Local LDA & 88.2 & 82.4 & 80.7 & 91.5 & 93.0 & 87.1\\
+DPPL & 91.0 & 83.2 & 79.3 & 92.3 & 93.4 & 87.8\\
+Global-DP & 91.1 & 84.8 & 80.6 & \textbf{92.4} & 95.0 & 88.8\\
+FedProto-style & 91.0 & 83.3 & 79.7 & 92.0 & 94.7 & 88.1\\
+PrivFuse & 91.1 & 85.7 & 80.8 & 92.2 & 94.8 & 88.9\\
+Ensemble of Local LR and PrivFuse & \textbf{91.2} & \textbf{85.8} & \textbf{81.0} & 92.3 & 94.9 & \textbf{89.0}\\
+Ensemble of Local LR and Local LDA & 88.5 & 82.4 & 80.8 & 91.5 & 93.2 & 87.3\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.96\textwidth}{\scriptsize Mean over 20 runs. The best result in each column is in bold.}
+\end{table}

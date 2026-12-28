@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Official-test balanced accuracy per center at the primary setting (BiomedCLIP, $d=64$, $\varepsilon=1$, $\delta=10^{-5}$, $n_b=64$ local training records). Mean over 20 repetitions (training subsample and DP noise redrawn); C0--C5 are the six source centers; Mean is the center-unweighted mean. The pooled LR row is a non-private reference that is not privacy-matched.}\label{tab:primary}
+{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & C0 & C1 & C2 & C3 & C4 & C5 & Mean\\
+\midrule
+Local LR & 0.256 & 0.368 & 0.365 & 0.308 & 0.567 & 0.361 & 0.371\\
+Local LDA & 0.256 & 0.327 & 0.311 & 0.302 & 0.531 & 0.315 & 0.340\\
+DPPL-style cosine & 0.261 & 0.356 & 0.418 & 0.240 & 0.388 & 0.349 & 0.335\\
+Global DP prototypes (LDA) & 0.259 & 0.295 & 0.238 & 0.201 & 0.374 & 0.288 & 0.276\\
+Count-weighted fusion & 0.171 & 0.305 & 0.222 & 0.182 & 0.368 & 0.291 & 0.256\\
+PrivFuse (proposed) & 0.263 & 0.409 & 0.363 & 0.306 & 0.483 & 0.310 & 0.356\\
+PrivFuse + audit gate & 0.259 & 0.327 & 0.313 & 0.303 & 0.531 & 0.315 & 0.341\\
+RiskCoupled v5 + gate & 0.156 & 0.200 & 0.143 & 0.162 & 0.339 & 0.250 & 0.208\\
+Pooled LR (non-private ref.) & 0.365 & 0.573 & 0.571 & 0.331 & 0.289 & 0.687 & 0.469\\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\caption{Signal-to-noise ratio (SNR) of the estimated offset and gain from offset correction ($\varepsilon=1$).}\label{tab:offrel}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Median SNR} & Rank correlation & \multicolumn{3}{c}{Gain (points)}\\
+\cmidrule(lr){4-5}\cmidrule(lr){7-9}
+Dataset & $n_b$ & Cases & Independent & Clustered & with the gain & Low SNR & High SNR & All\\
+\midrule
+Fed-ISIC2019 & 16 & 120 & 4.6 & -- & $0.09$ ($p=0.339$) & 0.4 & 1.8 & 0.6\\
+ & 64 & 120 & 11.9 & -- & $-0.14$ ($p=0.124$) & 0.2 & $-1.1$ & $-0.6$\\
+Camelyon17 & 16 & 100 & 2.9 & 3.7 & $0.06$ ($p=0.564$) & 0.4 & 0.4 & 0.3\\
+ & 64 & 100 & 8.1 & 7.3 & $-0.17$ ($p=0.096$) & 0.7 & 0.0 & 0.3\\
+TCGA-CRC-DX & 16 & 200 & 3.2 & 3.0 & $-0.04$ ($p=0.539$) & 3.5 & $-0.9$ & 1.3\\
+ & 64 & 200 & 7.8 & 4.2 & $-0.15$ ($p=0.029$) & 3.6 & $-3.0$ & 0.8\\
+TCGA-STAD & 16 & 100 & 2.7 & 2.5 & $-0.20$ ($p=0.050$) & 2.0 & $-1.6$ & 1.2\\
+ & 64 & 100 & 5.2 & 3.3 & $-0.36$ ($p<0.001$) & 2.0 & $-3.5$ & $-1.6$\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.96\textwidth}{\scriptsize Case: one institution in one run. Independent and clustered: variance of the offset under independent samples and under patient clustering. Low and high SNR: lowest and highest third of the cases. The $p$ values treat the cases as independent and are therefore too small.}
+\end{table}

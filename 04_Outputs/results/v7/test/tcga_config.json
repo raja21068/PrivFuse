@@ -1,0 +1,60 @@
+{
+ "features": "../features/tcga_biomedclip.npz",
+ "out": "../results/v7/test/tcga.csv",
+ "eps": [
+  "0.25",
+  "0.5",
+  "1",
+  "2",
+  "4",
+  "8",
+  "inf"
+ ],
+ "budgets": [
+  "16",
+  "32",
+  "64",
+  "128",
+  "256",
+  "all"
+ ],
+ "reps": 20,
+ "dev": false,
+ "frozen": "../results/v7/frozen_design.json",
+ "pos_class": 1,
+ "save_preds": true,
+ "meta": {
+  "encoder": "biomedclip",
+  "dataset": "TCGA-CRC-DX (Zenodo 3832231)",
+  "cap_per_patient": 300,
+  "sites": [
+   "5M",
+   "A6",
+   "AA",
+   "AD",
+   "AF",
+   "AG",
+   "AH",
+   "AY",
+   "AZ",
+   "CA",
+   "CK",
+   "CL",
+   "CM",
+   "D5",
+   "DC",
+   "DM",
+   "DY",
+   "EI",
+   "F4",
+   "F5",
+   "G4",
+   "NH",
+   "QG"
+  ],
+  "zip_sha256": {
+   "TRAIN.zip": "5fe61fd69dd72ced14db58ca92918d9a0c02f33344846236dd160cfd976883ab",
+   "TEST.zip": "f8850023d77f2b7cda624738b428e3eb14a2112f07d96cbad4fc170817fa9918"
+  }
+ }
+}
